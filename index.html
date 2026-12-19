@@ -111,8 +111,8 @@ bul.forEach(b=>{if(b.h){ctx.fillStyle='#fc4';ctx.beginPath();ctx.arc(b.x,b.y,5,0
  if(TOUCH&&state==='play'){ctx.globalAlpha=.55;ctx.fillStyle='#2af';ctx.beginPath();ctx.arc(BB.x,BB.y,BB.r,0,7);ctx.fill();ctx.globalAlpha=1;ctx.fillStyle='#fff';ctx.textAlign='center';ctx.font='bold 18px Malgun Gothic';ctx.fillText('폭탄',BB.x,BB.y+6);ctx.globalAlpha=ug>=100?.8:.3;ctx.fillStyle='#f93';ctx.beginPath();ctx.arc(UB.x,UB.y,UB.r,0,7);ctx.fill();ctx.globalAlpha=1;ctx.fillStyle='#fff';ctx.font='bold 16px Malgun Gothic';ctx.fillText('궁극기',UB.x,UB.y+6);}
  ctx.textAlign='center';
  if(state==='title'){ctx.fillStyle='#0009';ctx.fillRect(0,0,W,H);ctx.fillStyle='#fff';ctx.font='bold 56px Malgun Gothic';ctx.fillText('월야비행 月夜飛行',W/2,200);ctx.font='20px Malgun Gothic';
-  ctx.fillText(TOUCH?'이동: 화면을 손가락으로 끌기   폭탄: 오른쪽 아래 버튼   공격은 자동':'이동: 방향키/WASD (Shift: 정밀 이동)   폭탄: Z 또는 Space   공격은 자동',W/2,270);ctx.fillText('P 아이템=파워업(파워 4부터 유도탄), B=폭탄 보충, L=레이저(10초). 한 스테이지 끝에 보스가 나타납니다.',W/2,305);ctx.fillText(TOUCH?'궁극기: 게이지가 차면 왼쪽 주황 버튼':'궁극기: X 키 (적을 잡으면 게이지 충전)',W/2,340);
-  ctx.fillStyle='#7df';ctx.font='bold 26px Malgun Gothic';ctx.fillText((TOUCH?'화면을 터치해서 시작 (폰을 가로로 돌려주세요)':'Enter 키로 시작'),W/2,380);}
+  ctx.fillText(TOUCH?'이동: 화면을 손가락으로 끌기   폭탄: 오른쪽 아래 버튼   공격은 자동':'이동: 방향키/WASD (Shift: 정밀 이동)   폭탄: Z 또는 Space   공격은 자동',W/2,270);ctx.fillText('P=파워업(파워 4부터 유도탄)   B=폭탄 보충   L=레이저(10초)',W/2,305);ctx.fillText(TOUCH?'궁극기: 게이지가 차면 왼쪽 주황 버튼':'궁극기: X 키 (적을 잡으면 게이지 충전)',W/2,340);ctx.fillText('스테이지 끝에 보스가 나타납니다',W/2,375);
+  ctx.fillStyle='#7df';ctx.font='bold 26px Malgun Gothic';ctx.fillText((TOUCH?'화면을 터치해서 시작 (폰을 가로로 돌려주세요)':'Enter 키로 시작'),W/2,425);}
  if(state==='over'){ctx.fillStyle='#000a';ctx.fillRect(0,0,W,H);ctx.fillStyle='#f66';ctx.font='bold 56px Malgun Gothic';ctx.fillText('기체 격추',W/2,220);ctx.fillStyle='#fff';ctx.font='24px Malgun Gothic';ctx.fillText('점수 '+score+' / 최고 '+hi,W/2,280);ctx.fillText((TOUCH?'화면을 터치해서 재도전':'Enter 키로 재도전'),W/2,330);}
 }
 (function loop(){if(state==='play')update();draw();requestAnimationFrame(loop);})();
